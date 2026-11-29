@@ -1,12 +1,12 @@
 {
-    "version": "1.14.1",
+    "version": "1.14.2",
     "description": "WhiteAesther — Cross-platform desktop client for the Aether connection core",
     "homepage": "https://github.com/WhiteDNS/WhiteAesther",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteDNS/WhiteAesther/releases/download/v1.14.1/WhiteAesther_1.14.1_windows_x86_64.exe",
-            "hash": "c647cdfcc0fa6a82318cb7138fccaa813a9a0b77da4da1ecc9f6c5ee4874a463"
+            "url": "https://github.com/WhiteDNS/WhiteAesther/releases/download/v1.14.2/WhiteAesther_1.14.2_windows_x86_64.exe",
+            "hash": "004cf5c66e9c32e000bc980251649bf56520a076a9bbff4728aec6a457f399d3"
         }
     },
     "pre_install": [
