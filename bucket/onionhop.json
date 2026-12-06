@@ -1,12 +1,12 @@
 {
-    "version": "3.12",
+    "version": "3.12.1",
     "description": "Privacy-first desktop app that routes traffic through Tor (TUN/VPN and Proxy modes)",
     "homepage": "https://github.com/center2055/OnionHop",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/center2055/OnionHop/releases/download/v3.12/OnionHopV3-Portable-3.12-win-x64.zip",
-            "hash": "6921c1d5874d299e2ab3c71e2347e8b71b7822ee852306e1f6a46b9df604fa99"
+            "url": "https://github.com/center2055/OnionHop/releases/download/v3.12.1/OnionHopV3-Portable-3.12.1-win-x64.zip",
+            "hash": "e161b7113ff5b31021ddb384d0db13620feffc18804ed6faa79b46b2feef4ef0"
         }
     },
     "bin": [
