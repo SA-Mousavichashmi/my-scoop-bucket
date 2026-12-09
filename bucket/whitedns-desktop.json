@@ -1,16 +1,16 @@
 {
-    "version": "1.4.10",
+    "version": "1.4.11",
     "description": "WhiteDNS Desktop — DNS tunneling client with MasterDNS, CottenDNS, StormDNS, and Soar",
     "homepage": "https://github.com/WhiteDNS/WhiteDNS-Desktop",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-windows-x64.zip",
-            "hash": "a21a48f8159aa8f80c8864fff49df449d991a11856e9ca96ca329f6290a8b158"
+            "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-x64.zip",
+            "hash": "d84cbd508c5da596111110aea748ce472ca49df698ebcfde6f395688c64fd397"
         },
         "arm64": {
-            "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.10/WhiteDNS-Desktop-1.4.10-windows-arm64-windows-on-arm.zip",
-            "hash": "56625ce7eec6b381f198a5bd6dd2948b8f1c8698fec414a72750d19e6f8c5ea4"
+            "url": "https://github.com/WhiteDNS/WhiteDNS-Desktop/releases/download/desktop-v1.4.11/WhiteDNS-Desktop-1.4.11-windows-arm64-windows-on-arm.zip",
+            "hash": "9b5eecb62d5672aeecbd2bf1b7ecbd9c8edd5114b1f1a6e9f48c12630e89b068"
         }
     },
     "shortcuts": [
