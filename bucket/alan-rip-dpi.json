@@ -1,12 +1,13 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "Adaptive DPI bypass client with Xray core, TUN mode, and DoH shield",
     "homepage": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows",
     "license": "MIT",
+    "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v1.7.0/Alan-RIP-Dpi-v1.7.0-Windows-Portable.zip",
-            "hash": "3ef68fc71ad6889c714f4f6f7778f2d7a2cf37eed54e4639f905fb821f68c01b"
+            "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v1.8.0/Alan-RIP-Dpi-Setup-v1.8.0-win64.exe",
+            "hash": "42d894d298440421c237264d668ff6d97be4012481394964b290cc897c5fca6a"
         }
     },
     "shortcuts": [
@@ -19,11 +20,15 @@
         "configs",
         "logs"
     ],
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/DrAlanK/Alan-RIP-Dpi-Windows/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false && @.draft == false)].assets[*].browser_download_url",
+        "regex": "/releases/download/v([0-9.]+)/(?<asset>Alan-RIP-Dpi-Setup-v\\1-win64\\.exe)(?=\"|$)"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v$version/Alan-RIP-Dpi-v$version-Windows-Portable.zip"
+                "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v$version/$matchAsset"
             }
         },
         "hash": {

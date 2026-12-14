@@ -1,12 +1,12 @@
 {
-    "version": "1.1.2",
+    "version": "1.1.3",
     "description": "Windows desktop app for SNI spoofing, smart routing, Xray integration, and PoW (Psiphon + aether)",
     "homepage": "https://github.com/Floxu1/UAC-SNI-Spoofer-Windows",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Floxu1/UAC-SNI-Spoofer-Windows/releases/download/1.1.2/UAC-Spoofer-Desktop-v1.1.2-Windows-x64-portable.zip",
-            "hash": "d8dfdd942e053c025be625adbbe69fcd5ad388295cc0eca70636e279456b9294"
+            "url": "https://github.com/Floxu1/UAC-SNI-Spoofer-Windows/releases/download/1.1.3/UAC-Spoofer-Windows-Portable.zip",
+            "hash": "a3b71593fec668a6744fb8be984661dc5a642b250b74105cbb1681599a65ffe2"
         }
     },
     "shortcuts": [
@@ -15,15 +15,22 @@
             "UAC SNI Spoofer"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/Floxu1/UAC-SNI-Spoofer-Windows/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false && @.draft == false)].assets[*].browser_download_url",
+        "regex": "/releases/download/([0-9.]+)/(?<asset>UAC-Spoofer-(?:Windows-Portable|Desktop-v\\1-Windows-x64-portable)\\.zip)(?=\"|$)"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Floxu1/UAC-SNI-Spoofer-Windows/releases/download/$version/UAC-Spoofer-Desktop-v$version-Windows-x64-portable.zip",
+                "url": "https://github.com/Floxu1/UAC-SNI-Spoofer-Windows/releases/download/$version/$matchAsset",
                 "hash": {
                     "url": "$baseurl/SHA256SUMS.txt"
                 }
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }

@@ -16,7 +16,11 @@
             "OfficeDex"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/officecli/officedex/releases?per_page=100",
+        "jsonpath": "$[?(@.prerelease == false && @.draft == false)].assets[*].browser_download_url",
+        "regex": "/releases/download/v([0-9.]+)/OfficeDex-v\\1-windows-amd64\\.zip(?=\"|$)"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
