@@ -1,12 +1,12 @@
 {
-    "version": "3.2.0",
+    "version": "3.3.0",
     "description": "Multi-core VPN client for desktop: Xray, sing-box, Psiphon, Tor, DNS tunnels, WireGuard/AmneziaWG, OpenConnect, IKEv2",
     "homepage": "https://github.com/CluvexStudio/ZedSecure",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CluvexStudio/ZedSecure/releases/download/v3.2.0/ZedSecure-3.2.0-windows-x86_64.zip",
-            "hash": "7b8168b06775d7a1c5ad549fdeaa24062455459cd7144b6cec2939fb2cf43a6f"
+            "url": "https://github.com/CluvexStudio/ZedSecure/releases/download/v3.3.0/ZedSecure-3.3.0-windows-x86_64.zip",
+            "hash": "c3055dbaa51bb855059fda4f65bdb0879c985cb3ffad4518c864cd741da1730f"
         }
     },
     "extract_dir": "ZedSecure",
