@@ -1,5 +1,5 @@
 {
-    "version": "0.14.4b4",
+    "version": "0.14.4",
     "description": "Open-source automated time tracker (Tauri distribution, Latest Release & Pre-release)",
     "homepage": "https://activitywatch.net/",
     "license": "MPL-2.0",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4b4/activitywatch-tauri-v0.14.4b4-windows-x86_64.zip",
-            "hash": "2ae05ec7d681d397213925bcaec0c1a904d8181dd580ca351f9d448117b4972a"
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.4/activitywatch-tauri-v0.14.4-windows-x86_64.zip",
+            "hash": "96978618228dbf0d1ab20680ff754c94029a36e8bfb3a3841602d35770336b5b"
         }
     },
     "bin": "aw-tauri.exe",
