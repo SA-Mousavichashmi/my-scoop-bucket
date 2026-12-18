@@ -1,13 +1,13 @@
 {
-    "version": "1.2.6",
+    "version": "1.2.7",
     "description": "FrankyRenderer is an open-source DirectShow video renderer based on MPC Video Renderer and libplacebo with HDR tone mapping, Dolby Vision Profile 7 auto-detection, and custom shaders.",
     "homepage": "https://github.com/mryx007/FrankyRenderer",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mryx007/FrankyRenderer/releases/download/v1.2.6/FrankyRenderer-1.2.6-x64.zip",
-            "hash": "b503544668db34bdf0ad68d27634aa4344f4f8190c60b3f4e3836c5737e35844",
-            "extract_dir": "FrankyRenderer-1.2.6-x64"
+            "url": "https://github.com/mryx007/FrankyRenderer/releases/download/v1.2.7/FrankyRenderer-1.2.7-x64.zip",
+            "hash": "24f74fb234f9a506196a099b67c0174cbbb97688f9ee5b48fee4b1b0c0250bf4",
+            "extract_dir": "FrankyRenderer-1.2.7-x64"
         }
     },
     "post_install": [
