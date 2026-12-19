@@ -1,13 +1,13 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "description": "Adaptive DPI bypass client with Xray core, TUN mode, and DoH shield",
     "homepage": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows",
     "license": "MIT",
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v1.8.0/Alan-RIP-Dpi-Setup-v1.8.0-win64.exe",
-            "hash": "42d894d298440421c237264d668ff6d97be4012481394964b290cc897c5fca6a"
+            "url": "https://github.com/DrAlanK/Alan-RIP-Dpi-Windows/releases/download/v1.9.0/Alan-RIP-Dpi-Setup-v1.9.0-win64.exe",
+            "hash": "471afdb33463ad30d6a3db52b3d488b5538a1895f838f4f757df50bd8654ae13"
         }
     },
     "shortcuts": [
