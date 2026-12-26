@@ -1,16 +1,16 @@
 {
-    "version": "1.0.26",
+    "version": "1.0.27",
     "description": "WhiteVPN Desktop — Wails desktop client running the mihomo engine",
     "homepage": "https://github.com/WhiteDNS/WhiteVPN-Desktop",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteDNS/WhiteVPN-Desktop/releases/download/v1.0.26/WhiteVPN-Desktop-1.0.26-windows-x64.zip",
-            "hash": "79af10be5c29488cc85f28c5c03cc692212d424ba9617d3e5c852f3c05d0eec9"
+            "url": "https://github.com/WhiteDNS/WhiteVPN-Desktop/releases/download/v1.0.27/WhiteVPN-Desktop-1.0.27-windows-x64.zip",
+            "hash": "6125262a3e93f62c7fc7a831accdaf62d4bf8981a2b5a0e33177afea4824cda1"
         },
         "arm64": {
-            "url": "https://github.com/WhiteDNS/WhiteVPN-Desktop/releases/download/v1.0.26/WhiteVPN-Desktop-1.0.26-windows-arm64-windows-on-arm.zip",
-            "hash": "8e2a8a1323eec2ce36af6c1f64d9f6b5af432b550e594e1d17a7cc12fab56873"
+            "url": "https://github.com/WhiteDNS/WhiteVPN-Desktop/releases/download/v1.0.27/WhiteVPN-Desktop-1.0.27-windows-arm64-windows-on-arm.zip",
+            "hash": "384981921602ec4ebf8f9e0adece537168e241a70a30573fcc296b30a1d476b5"
         }
     },
     "shortcuts": [
