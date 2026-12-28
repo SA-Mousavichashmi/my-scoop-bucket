@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "description": "Lightweight Persian (Jalali/Shamsi) calendar app for Windows system tray",
     "homepage": "https://github.com/ShamsiTray/ShamsiTray",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ShamsiTray/ShamsiTray/releases/download/v1.4.0/ShamsiTraySetup-1.4.0.exe",
-            "hash": "0db3b57ebc6380732f104a6ae6ec3c59de6876af3f110e0242a8e2692697186e"
+            "url": "https://github.com/ShamsiTray/ShamsiTray/releases/download/v1.4.1/ShamsiTraySetup-1.4.1.exe",
+            "hash": "bbbf4c59a8263ab96c01a65059efb513a8bb466564439aec94cc64c1bb077c91"
         }
     },
     "innosetup": true,
