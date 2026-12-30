@@ -1,12 +1,12 @@
 {
-    "version": "5.1.96",
+    "version": "5.1.97",
     "description": "Cross-platform multi-core proxy and ping-testing desktop client (Avalonia UI) bundled with Xray, sing-box, and mihomo",
     "homepage": "https://github.com/mcodersir/dicodePing",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mcodersir/dicodePing/releases/download/v5.1.96/DicodePing-5.1.96-windows-x64-portable.zip",
-            "hash": "f7159cede4cc719af732a9b36b2a448a6f697d653da33c5855aa6386420246ef"
+            "url": "https://github.com/mcodersir/dicodePing/releases/download/v5.1.97/DicodePing-5.1.97-windows-x64-portable.zip",
+            "hash": "244ed5f6e1344cda8da3d83e35f8e634f4cdb0a21a19b3615faea2721ce4ffe7"
         }
     },
     "shortcuts": [
