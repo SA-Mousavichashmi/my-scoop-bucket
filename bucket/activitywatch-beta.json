@@ -25,9 +25,9 @@
     ],
     "extract_dir": "activitywatch",
     "checkver": {
-        "url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases",
-        "jsonpath": "$[*].tag_name",
-        "regex": "v(?<version>(?!0\\.14\\.1)(?:\\d+\\.\\d+\\.\\d+(?:b\\d+)?))"
+        "url": "https://api.github.com/repos/ActivityWatch/activitywatch/releases?per_page=100",
+        "jsonpath": "$[?(@.draft == false)].assets[*].browser_download_url",
+        "regex": "/releases/download/v(?<version>(?!0\\.14\\.1/)\\d+\\.\\d+\\.\\d+(?:b\\d+)?)/activitywatch-tauri-v\\k<version>-windows-x86_64\\.zip(?=\"|$)"
     },
     "autoupdate": {
         "architecture": {
