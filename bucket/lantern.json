@@ -1,13 +1,13 @@
 {
-    "version": "11.0.2-beta.6",
+    "version": "11.0.2-beta.7",
     "description": "Open-source censorship circumvention tool (Unified Latest / Beta)",
     "homepage": "https://github.com/getlantern/lantern",
     "license": "GPL-3.0-only",
     "notes": "Lantern uses a background service (LanternSvc) for system-wide VPN routing. If prompted, run 'lanternd install' from an elevated terminal.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getlantern/lantern/releases/download/v11.0.2-beta.6/lantern-installer-beta.exe",
-            "hash": "120705769cd4056ca98b9a4bf43b7852e5997fd3a69d363aa902d8f19c94cec2"
+            "url": "https://github.com/getlantern/lantern/releases/download/v11.0.2-beta.7/lantern-installer-beta.exe",
+            "hash": "8f8a2f2967c0fa7f874e1099e28fd614d0feee77003ecc29a5ecf8befa0cc70d"
         }
     },
     "innosetup": true,
