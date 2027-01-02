@@ -1,12 +1,12 @@
 {
-    "version": "0.11.5",
+    "version": "0.12.0",
     "description": "Free and open-source website and application blocker built in Rust with Pomodoro focus sessions and daily allowances",
     "homepage": "https://github.com/aadeshrao123/Focuser",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aadeshrao123/Focuser/releases/download/v0.11.5/Focuser_0.11.5_x64-setup.exe",
-            "hash": "53d96374d94ac172f5a9f4507bc55c87febdbb424e5d06eb4717866ef7c054b8"
+            "url": "https://github.com/aadeshrao123/Focuser/releases/download/v0.12.0/Focuser_0.12.0_x64-setup.exe",
+            "hash": "0ef5d1c6a13af8a14453e781e1ac0f0ead3f1b0e82c37b0cc53319edfc08e068"
         }
     },
     "pre_install": [
