@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0.1",
+    "version": "1.8.0.2",
     "description": "Smart workspace management for Windows 10 and Windows 11. Save and restore window layouts, positions, and application states automatically based on monitor configurations.",
     "homepage": "https://github.com/marvintrvl/WindowAnchor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marvintrvl/WindowAnchor/releases/download/v1.8.0.1/WindowAnchor-v1.8.0.1.exe#/WindowAnchor.exe",
-            "hash": "1978f4259eda168b32bf3af5b4db67c4f32abf2a3604c315176a76a4755081bb"
+            "url": "https://github.com/marvintrvl/WindowAnchor/releases/download/v1.8.0.2/WindowAnchor-v1.8.0.2.exe#/WindowAnchor.exe",
+            "hash": "2651988893ca8fc8f9348a99fca9aa732aa67efbf4ebe546b4621f3bcd6ab991"
         }
     },
     "bin": "WindowAnchor.exe",
